@@ -17,7 +17,7 @@ This can be done in many ways, and can bring several benefits such as:
 With that in mind, it makes sense to come up with a simple plan in order to maximise the effectiveness of our efforts. The plan will not be extensive and is not designed to add any unnecessary workload that will take the fun out of doing this. 
 
 ### How to market Ligma Teams
-**Social Media **
+**Social Media**
 
 Twitter
 
@@ -45,7 +45,7 @@ Other ideas:
 
 * Change teams names
 
-**Discord **
+**Discord**
 
 BigLig benzeen#6450
 
