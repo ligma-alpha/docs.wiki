@@ -15,3 +15,41 @@ This can be done in many ways, and can bring several benefits such as:
 * It’ll be fun innit 
 
 With that in mind, it makes sense to come up with a simple plan in order to maximise the effectiveness of our efforts. The plan will not be extensive and is not designed to add any unnecessary workload that will take the fun out of doing this. 
+
+### How to market Ligma Teams
+Social Media 
+
+Twitter
+
+Ligma Teams Twitter account already set up - https://twitter.com/LigmaTeams
+
+Account Managers:
+
+Borrid
+LenBets
+
+Twitter Content Subjects
+
+Ligma Teams’ teams (profiles etc)
+NFTeams updates/new/announcements
+NFTeams Tournaments and Ligma Teams progress 
+NFTeams stats (floor prices/tournament stats/other)
+
+Twitter ‘tone of voice’ will be fun/playful/banter but with a plan to showcase some of the best NFTeams related facts and stats thanks to some of the data guys we have in Ligma. 
+
+All Ligma members are encouraged to contribute tweet ideas/threads. Please get in touch with Borrid or LenBets
+
+It’s also important to engage with the NFTeams twitter community by replying, liking re-tweeting, and just generally taking part in relevant conversations.
+
+Other ideas:
+
+Change teams names
+
+Discord 
+
+BigLig benzeen#6450
+
+Account Manager:
+
+Dr Oz
+
